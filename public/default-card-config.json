@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "appName": "Green SM Electric Taxi - Wahyu Eka B.T.",
+  "bgSettings": {
+    "imageUrl": "/assets/driver-background.jpg?v=2",
+    "opacity": 20,
+    "position": "center 48%",
+    "size": "custom",
+    "scale": 62,
+    "repeat": false,
+    "overlayColor": "none",
+    "overlayOpacity": 0
+  },
+  "avatarSettings": {
+    "photoUrl": "/assets/driver-wahyu-default.jpg",
+    "zoom": 100,
+    "positionY": 25,
+    "positionX": 50
+  }
+}
