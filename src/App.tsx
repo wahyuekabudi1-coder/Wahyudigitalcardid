@@ -38,7 +38,7 @@ const WA_PREFILLED_TEXT = 'Halo Wahyu, saya ingin pesan mobil listrik taksi Gree
 const WA_URL = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(WA_PREFILLED_TEXT)}`;
 const DRIVER_WEBSITE_URL = 'https://sbyevrent.vercel.app/';
 const SMART_JOURNEY_URL = 'https://www.smartjourney.id';
-const SMART_TECH_URL = 'https://smarttech-theta.vercel.app/';
+const SMART_TECH_URL = 'https://smarttech-beta.vercel.app/';
 
 export default function App() {
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -459,7 +459,7 @@ export default function App() {
                       onClick={() => setShowSmartJourneyButton(false)}
                       className="font-mono text-xs sm:text-[13px] font-bold text-[#172554] hover:text-[#2563eb] transition-colors truncate tracking-wide text-left"
                     >
-                      smarttech-theta.vercel.app
+                      smarttech-beta.vercel.app
                     </a>
                   </div>
 
