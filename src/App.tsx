@@ -414,7 +414,7 @@ export default function App() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => setShowSmartJourneyButton(false)}
-                      className="font-mono text-xs sm:text-[13px] font-bold text-[#315B4F] hover:text-[#203C34] transition-colors truncate tracking-wide text-left"
+                      className="text-[13px] sm:text-sm font-bold text-[#315B4F] hover:text-[#203C34] transition-colors truncate tracking-tight text-left"
                     >
                       www.smartjourney.id
                     </a>
@@ -457,7 +457,7 @@ export default function App() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => setShowSmartJourneyButton(false)}
-                      className="font-mono text-xs sm:text-[13px] font-bold text-[#172554] hover:text-[#2563eb] transition-colors truncate tracking-wide text-left"
+                      className="text-[13px] sm:text-sm font-bold text-[#172554] hover:text-[#2563eb] transition-colors truncate tracking-tight text-left"
                     >
                       www.smarttechindo.com
                     </a>
